@@ -1,0 +1,14 @@
+fastapi==0.114.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.1
+python-dotenv==1.0.1
+SQLAlchemy==2.0.32
+pymysql==1.1.1
+alembic==1.13.2
+
+# We will add these in the next step when wiring DB + ML:
+# SQLAlchemy==2.0.32
+# pymysql==1.1.1
+# scikit-learn==1.5.2
+# joblib==1.4.2
+# pandas==2.2.2
